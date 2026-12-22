@@ -3,29 +3,30 @@
 /* eslint-disable */
 window.PAPERS = [
   {
-    "id": "2612.31362",
-    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-    "authors": "Shengqiong Wu et al.",
-    "published": "2026-12-18",
+    "id": "2612.35226",
+    "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+    "authors": "Iván del Pino, Anaís Garrell, Alberto Sanfeliu",
+    "published": "2026-12-21",
     "category": "multimodal",
     "categories": [
+      "cs.RO",
       "cs.CV"
     ],
     "tags": [
-      "agents",
+      "benchmark",
       "3d",
-      "video",
-      "multimodal",
+      "retrieval",
+      "embedding",
       "generation"
     ],
-    "summaryKo": "이 논문은 공간 지능을 체계적으로 개관하는 핸드북으로, 공간 인식 표현과 지각-추론-생성 파이프라인, 응용 및 향후 과제를 다섯 부분으로 정리한다.",
+    "summaryKo": "STORM은 관측 포즈에 기반한 분리형 토폴로지 메모리와 계층적 장면 그래프를 활용해 개방 어휘 3D 장면 그래프의 실환경 취약성을 완화하고, RAG 기반 공간 의도 해석과 도착 후 VLM 재검출로 목표 객체 탐색 및 내비게이션 웨이포인트 설정을 지원하는 프레임워크이다.",
     "detail": {
-      "problem": "공간 지능은 AGI로 가는 핵심 기둥이며 구현형 지각부터 멀티모달 이해와 상호작용적 세계 모델링까지 넓은 연구 영역과 응용을 아우르지만, 컴퓨터 비전·자연어 처리·3D/4D 모델링·로봇공학·인지 추론에 걸친 통찰을 체계적으로 연결한 개요가 필요하다.",
-      "method": "이 핸드북은 다섯 부분으로 구성해 공간 지능의 필요성과 공간 표현의 진화 및 정의, 단일 모달리티 및 교차 모달 정렬 기반의 공간 인식 표현, 지각-추론-생성 파이프라인, 다양한 응용 분야, 논의와 향후 방향(연구 격차, 벤치마킹, 실제 배포)을 정리한다.",
-      "takeaway": "AI·인지과학·공간 컴퓨팅 원칙을 종합해 연구자용 참고자료이자 개발자용 실무 가이드를 제공하고, 공간을 인식하며 강건하게 일반화되고 실제 상호작용에 깊이 기반한 에이전트·시스템 연구를 촉진하고자 한다. 초록은 구체적 실험 결과나 명시적 한계를 제시하지 않는다."
+      "problem": "개방 어휘 3D 장면 그래프는 시뮬레이션에서는 우수하지만, 실제 배포에서는 위치 추정 노이즈, 깊이 아티팩트, 분할 오류로 인해 깊이 번짐과 객체 중복 같은 연쇄적 메트릭 실패가 발생해 지도 신뢰성이 떨어진다.",
+      "method": "STORM은 노이즈에 민감한 3D 객체 재구성 대신 관측 포즈에 고정된 분리형 토폴로지 메모리를 사용하고, 공간 지식을 계층적 장면 그래프로 구성해 주변 맥락과 공간 관계로 유사 객체를 세밀하게 구분한다. 개방 어휘 질의는 적응적 질의 확장을 포함한 임베딩 기반 RAG 엔진으로 내비게이션 웨이포인트로 해석되며, 도착 후 현장 VLM 재검출 루프가 목표 인스턴스에 고정되어 안정적인 스테이징 포즈를 설정한다.",
+      "takeaway": "실환경 평가(6개 VLM 백본 포함)와 ScanNet 벤치마크에서 STORM은 밀집 기하-의미 기반 베이스라인보다 지도 충실도와 Object Density Ratio(ODR)에서 크게 우수하며, 공간 그래프를 한 자릿수 배 더 빠르게 구축했다. 또한 심한 시점 교란, 카메라 방향 오프셋, 최종 위치 허용 오차에서도 강건한 시각 재검출을 보였으나, 초록에는 별도의 한계가 명시되지 않았다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.31362v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31362v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.35226v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.35226v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -34,29 +35,29 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30523",
-    "title": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
-    "authors": "Wenhao Zhang et al.",
-    "published": "2026-12-18",
-    "category": "multimodal",
+    "id": "2612.34602",
+    "title": "Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction",
+    "authors": "Haonan Qin et al.",
+    "published": "2026-12-21",
+    "category": "cv",
     "categories": [
       "cs.CV"
     ],
     "tags": [
       "benchmark",
-      "agents",
-      "video",
-      "retrieval",
-      "multimodal"
+      "medical",
+      "multimodal",
+      "generation",
+      "detection"
     ],
-    "summaryKo": "VideoAHE는 라벨 없는 비디오로부터 비디오 이해용 harness를 자동 진화시키는 프레임워크로, 탐색과 진화의 두 단계를 통해 질의응답·시간적 그라운딩·검색 태스크에서 외부 벤치마크 성능을 향상시킨다.",
+    "summaryKo": "MedFH는 의료 대형 시각-언어 모델 응답의 최초 환각을 탐지·위치 추정·수정하기 위한 통합 프레임워크와 MedLHallu-Bench를 제안하고, 해당 벤치마크에서 최신 기준선보다 일관되게 우수한 성능을 보고한다.",
     "detail": {
-      "problem": "기존 방법은 미리 선택된 단일 데이터셋에 과적합되어 일반화 가능한 이득보다 데이터셋 특화 이득을 낳고, 방대한 탐색 공간과 개방형 탐색을 안내할 사전 지식이 부족하며, 실제 능력 향상 여부와 무관하게 수정이 회귀보다 많으면 수정안을 유지하는 문제가 있다.",
-      "method": "VideoAHE는 원시 비디오로부터 증거에 근거한 태스크를 자동 생성·검증하고, 개방형 세계와 능동적으로 상호작용하며 개별 구성요소 수정의 영향을 살펴 진화 방향을 정하는 탐색 단계와, 새로 생성된 검증 태스크를 통과한 수정안만 유지하는 진화 단계를 수행한다.",
-      "takeaway": "세 태스크 모두에서 진화된 harness는 진화에 사용되지 않은 여러 외부 벤치마크에서 시드보다 일관되게 우수한 성능을 보였으며, 누적 입력 토큰 예산은 시드와 동일하게 맞췄다. 초록에는 명시적인 한계가 제시되지 않았다."
+      "problem": "기존 방법은 임상 주장을 독립적으로 검증해 주장 간 의존성과 각 주장 평가에 필요한 멀티모달 맥락 증거를 간과한다. 이로 인해 의료 이미지, 환자 맥락, 의학 지식에 의해 뒷받침되지 않는 환각이 후속 주장으로 연쇄될 수 있다.",
+      "method": "MedFH는 통합 의미 트리 위의 논리 스레드로 주장 의존성을 명시적으로 모델링하고, 외부 도구에서 얻은 근거 증거와 논리 스레드로 선택한 선행 증거를 사용해 각 주장을 검증한다. 검증 결과를 바탕으로 최초 환각 주장을 찾고 그 직접적 논리 후속 주장을 캐스케이드 제안으로 사용해 원천 문장부터 수정하며, 방사선 보고서 생성과 진단 추론을 위한 멀티모달 벤치마크 MedLHallu-Bench도 도입한다.",
+      "takeaway": "MedLHallu-Bench 실험에서 MedFH는 최신 기준선보다 일관되게 우수했고, 외부 평가는 자연 생성 응답의 환각 수정 효과를 지지했다. 초록에는 별도의 한계가 명시되지 않았다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30523v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30523v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34602v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34602v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -65,27 +66,29 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30445",
-    "title": "RIGI-1: Hill-Climbing Medicine",
-    "authors": "Saikiran Akkapaka et al.",
-    "published": "2026-12-18",
-    "category": "llm",
+    "id": "2612.35215",
+    "title": "BullsEye: Webcam Eye-Tracking in the Browser with a Hybrid Geometric-Neural Design",
+    "authors": "Maxime Rivest, Christopher Potts, Moritz Sudhof",
+    "published": "2026-12-21",
+    "category": "cv",
     "categories": [
-      "cs.CL",
+      "cs.CV",
       "cs.AI"
     ],
     "tags": [
       "benchmark",
-      "medical"
+      "3d",
+      "privacy",
+      "video"
     ],
-    "summaryKo": "RIGI-1은 의료 전문가용 122B 파라미터 어시스턴트로, 9개 의료 벤치마크에서 평균 72.9점을 기록해 프런티어 모델에 필적하는 성능을 보인다고 초록에서 제시한다.",
+    "summaryKo": "BullsEye는 하이브리드 기하-신경 설계와 브라우저 내 연합 학습을 활용해 가볍고 개인정보를 보호하는 웹캠 기반 브라우저 내 시선 추적의 새로운 최신 성능을 제시한다.",
     "detail": {
-      "problem": "의료 전문가의 복잡하고 개방적인 업무에 신뢰할 수 있는 학습 신호를 얻는 것이 문제다.",
-      "method": "시뮬레이션된 환자 기록, 임상 가이드라인, 기존 데이터셋을 자동 채점 가능한 과제로 전환하는 파이프라인을 개발하고, 의료 전문가와 함께 53개 과제군과 50만 개 이상의 과제를 설계했다. 이를 바탕으로 8라운드의 에이전트형 강화학습과 정책 증류를 교차 수행해 RIGI-1을 학습했다.",
-      "takeaway": "RIGI-1은 9개 의료 벤치마크 중 7개 공개 벤치마크에서 평균 72.9점으로 기본 모델 Qwen3.5-122B의 64.4점을 넘었고, 평가에서 최고점인 GPT-6.1 Sol과 1.4점 차이를 보였다. 또한 평가한 공개 가중치 의료 모델 중 최고 평균 점수와 MEDEC, NOHARM, AgentClinic, SCT-Public 최고 점수를 기록했으며 추정 서빙 비용은 GPT-6.1 Sol API 가격의 약 1/15이라고 제시됐다. 초록에는 명시된 한계가 없다."
+      "problem": "웹캠 기반 시선 추적은 과학 및 산업 분야에서 널리 쓰이며, 최근 접근법들은 브라우저에서 전부 실행되면서도 정확한 시선 추정을 수행한다. BullsEye는 이러한 맥락에서 가볍고 사용하기 쉬우며 개인정보 보호 연합 학습을 지원하는 브라우저 내 시선 추적 도구를 목표로 한다.",
+      "method": "BullsEye는 명시적 3D 기하 구성요소로 얼굴 랜드마크에서 머리 자세를 추정하고 가상 카메라를 회전시켜 눈을 수평으로 맞춘 뒤 예측된 시선 광선을 화면과 교차시키는 하이브리드 기하-신경 설계를 사용한다. 주요 학습 구성요소는 SaccadeJS에서 초기화해 한 사람의 약 20분 영상(6,472프레임)으로 미세조정한 5.19M 파라미터 eye-strip 모델이며, 각 신규 사용자에 대해 브라우저 탭 내 WebAssembly에서 경량 LoRA를 로컬 학습하고 영상은 컴퓨터 밖으로 나가지 않는다.",
+      "takeaway": "MPIIFaceGaze와 ETH-XGaze 벤치마크에서 BullsEye는 모든 보정 예산에서 SaccadeJS와 WebEyeTrack을 능가하며 특히 타깃이 적을 때 우위가 뚜렷하고, 머리 기울기가 포함된 조건의 직접 비교 보정 실험에서도 SaccadeJS를 앞선다. 다만 86M 파라미터의 UniGaze-B16에는 뒤처지지만, 평가에서 브라우저 내 배포 성공률은 BullsEye 100% 대 UniGaze-B16 31%였고, 참가자 그룹 간 익명 LoRA 집계로 스트레스 테스트의 중앙 오차를 6.10cm에서 5.27cm로 줄였다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30445v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30445v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.35215v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.35215v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -94,27 +97,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30448",
-    "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
-    "authors": "Yi Zhang et al.",
-    "published": "2026-12-18",
-    "category": "multimodal",
+    "id": "2612.34262",
+    "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+    "authors": "Zi-Ao Ma et al.",
+    "published": "2026-12-21",
+    "category": "llm",
     "categories": [
-      "cs.CV"
+      "cs.CL"
     ],
     "tags": [
       "benchmark",
-      "multimodal",
-      "generation"
+      "agents",
+      "retrieval",
+      "multimodal"
     ],
-    "summaryKo": "PITA는 외부 비주얼 코덱 없이 원시 픽셀 공간에서 이미지와 텍스트를 통합적으로 흐름 모델링하는 연속 멀티모달 플로우 모델이다.",
+    "summaryKo": "이 논문은 멀티모달 검색 에이전트 후속 학습용 합성 과제에서 답을 구성하기에 충분한 증거가 문제 해결에 반드시 필요하지는 않은 '충분성-필요성 격차'를 정의하고, 이를 줄이는 EvidenceWeave 프레임워크를 제안한다.",
     "detail": {
-      "problem": "기존 통합 연속 멀티모달 플로우는 동결된 잠재 공간에서 외부 비주얼 코덱을 통해 동작하여, 공간 구조와 의미론 사이의 단일 인코더 트레이드오프, 배포 오버헤드, 손실성 고정 해상도 표현 문제를 가진다.",
-      "method": "PITA는 추론 시 외부 비주얼 인코더나 디코더 없이 원시 픽셀을 직접 처리한다. 학습 시 양방향 이중 교사 정렬로 기하학적·의미론적 사전 지식을 중간 Transformer 레이어에 내재화하고, 안정화된 단일 패스 픽셀-텍스트 플로우 모델링과 신뢰도 기반 병렬 텍스트 디코딩을 결합한다.",
-      "takeaway": "통제 비교에서 학습 시 이중 교사 감독은 절반 미만의 배포 파라미터로 동결 코덱의 단일 인코더 트레이드오프를 깨고, 모델 스케일과 함께 향상되며, 동결 코덱 백본의 약한 모달리티도 개선한다. 사전 학습 언어 모델 없이 처음부터 학습한 PITA는 절반의 샘플링 평가로 텍스트-이미지 생성에서 강한 생성 전용·LLM 초기화·잠재 플로우 베이스라인과 대등하거나 능가하고, 대부분의 시각 이해 벤치마크에서 비-LLM 통합 모델을 앞서며, 단일 GPU에서 JUICE-2B보다 생성 1.6배, 시각 질의응답 6.5배 빠르고, 편집 패치 밖은 비트 단위로 보존하는 국소 이미지 편집, 순서 없는 결합 공간 계획, 제로샷 해상도·종횡비 외삽을 가능하게 한다. 초록에는 명시적 한계가 제시되지 않았다."
+      "problem": "기존 합성 방법은 상호 연결된 증거를 다단계 해답 구조로 조직하고 구조적 제약과 솔버 기반 필터링으로 질문을 도출하지만, 시각적 근거 사실이 텍스트만으로 회복되거나 의도된 전제가 우회되고 중간 답이 프롬프트에 누출될 수 있어 과제가 유효해도 의도된 능력을 감독하지 못할 수 있다.",
+      "method": "EvidenceWeave는 증거 접근, 전제 의존성, 정보 노출을 함께 다루는 과제 합성 프레임워크로, 적격 원자 관계를 다단계 의존성으로 구성하면서 중간 답을 암시적으로 유지해 증거 획득과 중간 추론을 질의가 요구하는 정보에 연결한다.",
+      "takeaway": "실험에서 제안 질의는 평가된 공개 질의보다 직접 답 복구율이 낮고 온라인 시각 접근에 강하게 의존하며, 정답 교사 해법에서 시각 증거 획득과 사용을 유도했다. Qwen3.5-27B를 결과 궤적으로 미세조정하면 5개 핵심 벤치마크에서 성능이 향상되고 동일 백본의 공개 질의 대안보다 우수하며 더 다양하고 연결된 증거 사용을 보였으나, 초록에는 명시적 한계가 제시되지 않았다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30448v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30448v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34262v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34262v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -123,28 +127,29 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30657",
-    "title": "Agentic Proofreading for Live-Cell Microscopy Tracking",
-    "authors": "Yu Zhou et al.",
-    "published": "2026-12-18",
-    "category": "multimodal",
+    "id": "2612.34367",
+    "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+    "authors": "Yuqi Lu et al.",
+    "published": "2026-12-21",
+    "category": "llm",
     "categories": [
-      "cs.CV",
-      "cs.AI"
+      "cs.IR",
+      "cs.AI",
+      "cs.CL"
     ],
     "tags": [
+      "retrieval",
       "benchmark",
-      "agents",
-      "detection"
+      "generation"
     ],
-    "summaryKo": "이 논문은 생세포 추적에서 분할·연결·분열 오류를 VLM 에이전트로 함께 수리하는 프레임워크와 벤치마크, 미세조정 모델을 제안한다.",
+    "summaryKo": "DG-HCA는 계층적 Semantic ID 생성을 위한 이중 세분화 계층적 크레딧 할당 프레임워크로, 검색 피드백과 SID 수준 신호를 활용해 추론 기반 생성 추천의 정책 최적화를 개선한다.",
     "detail": {
-      "problem": "생세포 현미경 추적은 분할 후 연결 파이프라인에 주로 의존하며, 분할 오류가 하위 연결·분열 실패를 유발해 연구자가 재학습·알고리즘 비교·수동 수정을 반복해야 한다.",
-      "method": "VLM에 세포 형태와 운동 궤적을 능동적으로 검사하고 추적 오류를 직접 수정하는 도구를 제공하는 에이전트 수리 하네스를 구축하고, 다중 컬렉션 추적 수리 벤치마크를 만들며, 로컬 배포용 소형 오픈웨이트 VLM을 미세조정한다.",
-      "takeaway": "제안은 전문가의 수동 검수 부담을 줄이는 것을 목표로 하며, 미세조정된 소형 VLM은 독점 최전선 모델과의 격차를 줄이고 보지 못한 데이터셋에 일반화한다고 보고한다. 초록에는 별도의 한계가 명시되지 않았다."
+      "problem": "추론 기반 생성 추천은 보통 시퀀스 수준 강화학습으로 단일 결과 수준 이점을 모든 토큰에 전파하지만, 계층적 SID에서는 잘못된 suffix가 긍정 이점으로 강화되거나 올바른 prefix가 부정 이점으로 억제되는 상충된 크레딧 신호가 생길 수 있다.",
+      "method": "DG-HCA는 Constrained Beam Search의 검색 피드백에 정책 최적화를 접지하고, 추론 궤적 수준의 Ranking-Driven Reasoning Credit과 SID 행동 수준의 Target-Path SID Credit 및 Target-Path Recovery로 크레딧을 이중 세분화한다.",
+      "takeaway": "세 공개 Amazon 데이터셋 실험에서 DG-HCA는 경쟁력 있는 추천 성능을 보이며 세 데이터셋 모두에서 최고 NDCG@10을 얻었고, 절제 연구는 SID 수준 크레딧 할당과 Target-Path Recovery의 효과를 검증했다. 초록에는 한계가 명시되어 있지 않다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30657v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30657v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34367v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34367v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -153,28 +158,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30678",
-    "title": "PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments",
-    "authors": "Maxime Mérizette et al.",
-    "published": "2026-12-18",
-    "category": "cv",
+    "id": "2612.35149",
+    "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+    "authors": "Arnav Gudibande et al.",
+    "published": "2026-12-21",
+    "category": "llm",
     "categories": [
-      "cs.CV"
+      "cs.LG",
+      "cs.CL",
+      "cs.MA"
     ],
     "tags": [
       "benchmark",
-      "3d",
-      "autonomous-driving",
-      "generation"
+      "agents"
     ],
-    "summaryKo": "PICS는 절차적 생성과 가상 TLS 센서 기반 물리 시뮬레이션을 통해 인간 입력 없이 대규모 실내 3D 포인트 클라우드를 생성·라벨링한 데이터셋으로, 3D 실내 의미 분할의 사전학습에 활용할 수 있음을 보인다.",
+    "summaryKo": "Hydra는 웹 검색·코드 실행 샌드박스·직접 피어 메시징을 활용하는 연구용 멀티에이전트 시스템을 대규모 비동기 강화학습으로 훈련해 연구 벤치마크와 미지 영역 일반화에서 비용-품질 파레토 프론티어를 개선한 연구다.",
     "detail": {
-      "problem": "3D 포인트 클라우드의 의미·인스턴스 분할은 자율주행, 로봇, BIM 등에 중요하지만, 실내 포인트 클라우드는 작은 객체의 밀도가 높아 어렵고 대규모 획득·라벨링 비용이 크다.",
-      "method": "PICS는 절차적 생성으로 거의 무한한 3D 장면을 만들고, 가상 TLS 센서 기반 물리 시뮬레이션으로 실제 스캔의 고밀도 포인트, 아티팩트, 가림을 재현한다. 100,000m² 이상에서 650억 개 이상의 포인트를 80개 의미 클래스로 라벨링한다.",
-      "takeaway": "PICS 사전학습은 INLUT3D와 3DSES에서 실제 데이터셋(예: ScanNet) 사전학습과 비슷하거나 더 나은 성능을 보여 mIoU를 평균 +3.6% 향상했고, 처음부터 학습하는 것보다 평균 +14.3% 향상하며 학습 시간을 줄였다. 초록에는 별도의 한계가 제시되지 않았다."
+      "problem": "개방형 연구는 실제 웹에서 모호성과 상충하는 증거를 다루며 엄격한 비용·지연 제약 아래 깊이 조사해야 하지만, 이를 위한 확장 가능한 멀티에이전트 강화학습이 필요하다.",
+      "method": "321B 파라미터 GLM-5.3-Flash 기반 모델로, 에이전트 팀이 웹 검색과 페이지 파싱을 코드 실행 샌드박스에서 수행하고 직접 피어 메시징으로 협력하도록 구성해, 검색된 웹 출처로 검증되는 개방형 과제 웹 커리큘럼에서 대규모 비동기 강화학습으로 훈련한다.",
+      "takeaway": "Hydra는 WANDR, DSQA-300, BrowseComp-300과 Legal Research Bench v2 등에서 품질-비용 파레토 프론티어를 개선하고, 재정·법률 같은 미지 영역 연구로의 일반화를 보이며 Legal Research Bench v2에서 오픈웨이트 모델 중 1위를 기록했다. 또한 낮은 노력 모델이 미훈련 기반 모델의 최대 노력보다 우수하는 등 연구용 RL 설계에 대한 통찰을 제시하지만, 초록에는 구체적인 한계가 명시되지 않는다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30678v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30678v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.35149v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.35149v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -183,28 +188,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.31046",
-    "title": "Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition",
-    "authors": "Zeruo Yang et al.",
-    "published": "2026-12-18",
+    "id": "2612.34598",
+    "title": "The deepest stage of masked-autoencoder 3D U-Nets is dead or bypassed: implications for medical image foundation models",
+    "authors": "Ricky Walsh et al.",
+    "published": "2026-12-21",
     "category": "cv",
     "categories": [
       "cs.CV",
-      "cs.AI"
+      "cs.LG"
     ],
     "tags": [
-      "benchmark",
+      "3d",
       "medical",
-      "multimodal"
+      "survey"
     ],
-    "summaryKo": "이 논문은 의료 VQA에서 의료 도메인 적응이 대규모 시각-언어 모델의 다중모달 정보 사용을 어떻게 바꾸는지 정보 이론적 부분 정보 분해로 진단하는 MedAdapt-PID 프레임워크를 제안하고, 적응이 총 의사결정 관련 정보를 일관되게 늘리지 않으면서 정보 구성은 변화시킨다고 보고한다.",
+    "summaryKo": "50개 공개 3D 기초 모델 조사에서 6개 모델의 가장 깊은 인코더 스테이지가 사망 상태(사전학습 중 사실상 그래디언트를 받지 않고 가중치 감쇠로만 감소)임을 발견하고, 뇌 MRI 통제 사전학습과 하류 과제 및 선형 프로브 실험을 통해 원인과 영향, 권고사항을 제시했다.",
     "detail": {
-      "problem": "의료 도메인 적응은 의료 VQA에서 대규모 시각-언어 모델의 성능을 향상시키지만, 적응이 다중모달 정보 사용을 어떻게 변화시키는지는 잘 이해되지 않는다. 정확도 기반 평가를 보완할 정보 구성 차원의 진단이 필요하다.",
-      "method": "MedAdapt-PID는 결정 관련 정보를 중복, 시각 고유, 텍스트 고유, 시너지 성분으로 분해한다. 저자들은 neural BATCH와 discrete BROJA를 평가해 BATCH의 신뢰성 한계를 확인하고, 매개변수 민감도 및 부트스트랩 불확실성 분석을 포함한 discrete BROJA 파이프라인을 채택해 아키텍처가 일치한 기본 및 의료 적응 LVLM을 여러 의료 VQA 벤치마크에서 비교한다.",
-      "takeaway": "의료 적응은 총 의사결정 관련 정보를 일관되게 증가시키지 않으면서 정보 구성을 변화시켰고, 평균적으로 텍스트 고유 정보는 줄고 시각-텍스트 시너지는 늘었으며 깊은 레이어와 적응으로 교정된 예측에서 시너지 증가가 더 일관적이었다. 이 결과는 PID가 정확도 기반 평가를 보완할 수 있음을 보여주며, BATCH의 신뢰성 한계와 적응에 따른 총 정보의 비일관적 증가가 확인되었다."
+      "problem": "많은 의료 영상 기초 모델이 MAE 사전학습에 기반하지만, 사전학습된 인코더의 가장 깊은 스테이지가 실제로 유효한 그래디언트를 받으며 학습되는지는 점검되지 않았다. 이 논문은 이러한 사망 스테이지의 존재와 하류 성능 및 미세조정에 미치는 영향을 조사하려 했다.",
+      "method": "50개 공개 3D 기초 모델을 조사하고, 뇌 MRI에서 통제된 사전학습을 수행해 SGD와 일반 U-Net 스킵 연결, AdamW, 마스크 토큰 스킵, 스킵 없음의 조합을 비교했다. 또한 3개 분할 과제와 3개 분류 과제, 다양한 미세조정 레시피, nnFoundation CNN의 선형 프로브를 평가했다.",
+      "takeaway": "사망한 가장 깊은 스테이지는 SGD와 일반 스킵 연결이 함께 있을 때만 발생했고, 전체 미세조정 후 다운스트림 성능에 영향을 미쳤다는 증거는 없었다. 다만 사전학습된 깊은 가중치의 크기가 미세조정 레시피에 따른 가중치 변화량에 영향을 주었고, nnFoundation CNN의 사망 스테이지 선형 프로브는 무작위 초기화 인코더와 비슷한 평균 AUROC 0.59 대 0.60을 보인 반면 앞선 스테이지 프로브는 0.75였다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.31046v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31046v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34598v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34598v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -213,28 +218,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30164",
-    "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
-    "authors": "Wentao Yang et al.",
-    "published": "2026-12-18",
-    "category": "multimodal",
+    "id": "2612.34608",
+    "title": "Leveraging Diffusion MLLMs for Image Editing via Dynamic Masked Generation",
+    "authors": "Zhen Wang et al.",
+    "published": "2026-12-21",
+    "category": "cv",
     "categories": [
-      "cs.CL",
       "cs.CV"
     ],
     "tags": [
+      "benchmark",
       "diffusion",
       "multimodal",
       "generation"
     ],
-    "summaryKo": "DARL은 검증된 자동회귀 접두사를 유지하면서 미래 토큰 구간을 병렬로 추론하는 하이브리드 디코딩 프레임워크로, 문서-마크업 생성에서 정확도를 유지 또는 향상시키면서 최대 2.3배 속도를 높인다.",
+    "summaryKo": "DynEdit은 dMLLM의 마스크 생성 특성을 활용해 고정 마스크·정적 소스 가이던스·사전 정의된 생성 궤적의 한계를 극복하는 학습 불필요(training-free) 이미지 편집 프레임워크를 제안한다.",
     "detail": {
-      "problem": "자동회귀 기반 멀티모달 대형 언어 모델은 복잡한 문서-마크업 생성에서 뛰어난 정확도를 보이지만 순차 디코딩으로 인해 지연이 크다. 반면 기존 병렬 및 확산 기반 방법은 추론을 가속하지만 엄격한 구조적 의존성을 유지하기 어려워 파싱 오류가 크게 증가한다.",
-      "method": "DARL은 검증된 자동회귀 접두사를 유지해 구문적 정확성을 확보하면서 향후 토큰의 국소 구간을 병렬로 추측 생성하는 Sliding Diffusion Block을 도입한 하이브리드 디코딩 프레임워크이다. 또한 Online Monte Carlo Trajectory Generation으로 모델의 실시간 상태에 따라 후보 경로를 동적으로 샘플링하고, Diffusion Trajectory Preference Optimization으로 즉시 및 전방 보상을 결합해 예측 궤적 공간의 수렴을 최적화한다.",
-      "takeaway": "OmniDocBench-1.5와 olmOCR-Bench 실험에서 DARL은 문서 파싱의 새로운 파레토 프런티어를 형성하며, 최첨단 자동회귀 기준선의 정확도와 동등하거나 능가하면서 최대 2.3배의 속도 향상을 달성한다. 초록에는 명시적인 한계가 제시되지 않았다."
+      "problem": "기존 dMLLM 기반 편집은 고정된 편집 마스크, 정적 소스 가이던스, 사전 정의된 생성 궤적에 의존해 편집 위치 지정이 유연하지 못하고 소스 일관성이 저하된다.",
+      "method": "병렬 이중 분기 구조를 통해 (1) 생성 전반에 걸쳐 편집 가능한 토큰을 자동 식별하는 동적 편집 위치 지정, (2) 편집 영역과 생성 단계에 따라 소스 보존을 조정하는 적응적 소스 가이던스, (3) 디코딩 스케줄을 동적으로 정교화하는 편집 인식 토큰 디코딩을 도입한다.",
+      "takeaway": "다양한 이미지 벤치마크에서 마스크 없는 설정과 외부 마스크 기반 설정 모두에서 편집 품질, 편집 효율, 소스 보존이 일관되게 향상되어 다양한 편집 시나리오에서 강한 일반화를 보인다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30164v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30164v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34608v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34608v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -243,28 +248,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30583",
-    "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
-    "authors": "Sicong Li et al.",
-    "published": "2026-12-18",
-    "category": "llm",
+    "id": "2612.34622",
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "authors": "HyWorld Team",
+    "published": "2026-12-21",
+    "category": "multimodal",
     "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.SE"
+      "cs.CV"
     ],
     "tags": [
-      "benchmark",
-      "agents"
+      "agents",
+      "3d",
+      "multimodal",
+      "generation"
     ],
-    "summaryKo": "DeeperSWE는 기존 저장소 수준 벤치마크와 RL 데이터셋의 과제를 이슈 설명·테스트 패치·기본 Docker 환경을 유지한 채 난이도별로 확장하는 SWE-Carve 기반 다중 파일 벤치마크 및 RL 데이터셋을 제안한다.",
+    "summaryKo": "Hy-World 3는 생성기, 재구성기, 구성기 세 모듈을 통해 고해상도·대규모·편집 가능한 3D 월드 생성과 상호작용 탐색, 에이전트 지원 3D 편집을 지원하는 멀티모달 월드 모델이다.",
     "detail": {
-      "problem": "저장소 수준 코딩 벤치마크와 RL 데이터셋은 주변 헬퍼 로직이 이미 있어 한두 함수만 수정하는 PR 기반 과제가 많아, 에이전트가 숙달될수록 벤치마크 변별력과 그룹 내 RL 보상 분산이 사라지는 문제가 있다. 새 PR 수집이나 명세 합성은 프롬프트-테스트 불일치, 보상 해킹, 비싼 컨테이너 설정 위험을 수반한다.",
-      "method": "SWE-Carve는 LLM 없이 호출 그래프 추적과 테스트 실행만으로 통과 테스트를 깨뜨리는 지원 함수를 식별하고, 기준 커밋에서 그 함수들을 다양한 비율로 제거해 이슈 해결과 누락 코드 복원을 요구하는 여러 난이도 과제를 만든다. 이슈 설명, 테스트 패치, 기본 Docker 환경은 보존하며, 12,550개 실패 assertion을 감사해 이슈와 남은 코드에서 추론 가능한 89.8%만 반영하고 나머지 거짓 음성 테스트는 점수 산정에서 제외한다.",
-      "takeaway": "DeeperSWE는 4개 벤치마크의 어려운 과제에서 확장한 7개 언어·64개 다중 파일 과제로, 5개 프런티어 모델의 Pass@1이 17.2~32.8포인트 하락(12.5~35.9%)하고 최상위 모델 격차는 1.6에서 10.9포인트로 벌어졌다. 또한 3개 공개 데이터셋의 검증된 시드 4,504개를 20,433개 다단계 인스턴스(4.5배)로 확장했으며, 완전한 롤아웃이 수집된 363개 샘플 시드에서 보상 분산이 0이 아닌 훈련 가능 인스턴스가 108개에서 218개(+102%)로 늘었다. 초록에는 별도의 한계가 명시되지 않았고 코드와 데이터셋은 공개 예정이다."
+      "problem": "고해상도·대규모·편집 가능한 3D 월드 생성에는 시각 합성, 충실한 공간 표현, 목표 지향 조작을 연결하는 것이 필요하다. Hy-World 3는 Hy-World 2를 이러한 방향으로 체계적으로 발전시키고자 한다.",
+      "method": "생성기는 파노라마와 고해상도 신규 시점을 생성해 광범위한 3D 장면의 생성과 탐색을 지원한다. 재구성기는 기하학적으로 정확하고 시각적으로 충실한 3D 표현을 만들며, 구성기는 코딩 에이전트를 사용해 재구성된 장면을 편집·분해하고 메시 자산을 통합해 다운스트림 시뮬레이션과 응용을 준비한다.",
+      "takeaway": "초록은 3D 월드 생성, 상호작용 탐색, 에이전트 지원 3D 편집 응용 사례를 제시하며, 시각 생성·재구성·에이전트 기반 구성을 연결해 통합 월드 모델로 나아가는 단계라고 설명한다. 초록에는 명시적인 한계가 제시되지 않았다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30583v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30583v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34622v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34622v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -273,28 +278,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.31127",
-    "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
-    "authors": "Haijiang Liu et al.",
-    "published": "2026-12-18",
-    "category": "llm",
+    "id": "2612.34654",
+    "title": "Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection",
+    "authors": "Mingyi Zhu et al.",
+    "published": "2026-12-21",
+    "category": "multimodal",
     "categories": [
-      "cs.AI",
-      "cs.CL",
-      "cs.CY"
+      "cs.CV",
+      "cs.AI"
     ],
     "tags": [
-      "benchmark",
-      "survey"
+      "video",
+      "generation",
+      "detection"
     ],
-    "summaryKo": "CulturalSynth는 구조화된 문화 지식 증류와 선호 기반 추론 합성을 결합해 비-WEIRD 국가의 분포형 의견 예측 성능과 문화적 형평성을 개선하려는 시스템이다.",
+    "summaryKo": "MLLM 기반 AIGV 탐지기의 생성 패러다임별 성능 불균형, 특히 I2V에서의 Temporal Artifact-Attention Misalignment를 완화하기 위해 외적·내적 수준의 공동 최적화 전략인 BiTRA를 제안하고, 실험을 통해 모든 생성 패러다임에서의 효과와 기존 SOTA 대비 우수성을 확인한 논문이다.",
     "detail": {
-      "problem": "LLM이 글로벌 인프라가 되면서 균형 잡힌 문화 간 의견 분포 예측이 중요하지만, 현재 LLM은 검증 가능한 문화적 근거와 맥락-예측을 잇는 일관된 추론이 부족해 비-WEIRD 국가의 분포 예측에서 성능이 떨어진다.",
-      "method": "CulturalSynth는 외부 지식을 사회학적 근거를 가진 8가지 문화적 관점으로 증류하고 선호 필터링된 chain-of-thought 근거를 생성하며, 65개국 15,040개 국가-질문 쌍에 사후 근거를 추가한 CulturalSynth-WVS 데이터셋을 공개한다.",
-      "takeaway": "CulturalSynth-WVS로 미세조정된 모델은 World Values Survey에서 1-JSD와 EMD의 30% 이상 상대적 개선과 최악 교차 클러스터 분산 32% 감소를 보였고 Hofstede 설문 모듈로 이전 가능한 이득을 보였으며, 견고성 검사에서 1-JSD 기준 +0.09~+0.13의 잔여 문화/형평성 기여를 확인했다. 초록에는 별도의 한계는 명시되지 않았다."
+      "problem": "최근 AIGV 탐지에서는 MLLM 기반 방법이 주로 사용되지만, 서로 다른 생성 패러다임의 샘플 간 차이를 간과한다. 이로 인해 탐지기 성능이 패러다임별로 불균형하며, 특히 I2V 샘플에서 Temporal Artifact-Attention Misalignment로 인한 취약성이 두드러진다.",
+      "method": "BiTRA는 외적 수준에서 시간적 아티팩트 사전을 활용해 판별 정보를 선택하는 Selective Hierarchical Artifact Injection을 도입하고, 내적 수준에서 KL margin loss로 LLM 디코더의 과도한 attention bias를 완화하는 Temporal Attention Smoother를 적용하는 공동 최적화 전략이다.",
+      "takeaway": "광범위한 실험에서 제안 방법은 모든 생성 패러다임에서 효과를 보였고 기존 SOTA 방법보다 우수함을 확인했다. 초록에서는 별도의 한계를 명시하지 않는다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.31127v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31127v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34654v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34654v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -303,29 +308,28 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.31221",
-    "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-    "authors": "Florian Hönicke et al.",
-    "published": "2026-12-18",
-    "category": "multimodal",
+    "id": "2612.34704",
+    "title": "Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers",
+    "authors": "Wenchao Zhang et al.",
+    "published": "2026-12-21",
+    "category": "cv",
     "categories": [
-      "cs.CL"
+      "cs.CV"
     ],
     "tags": [
       "benchmark",
-      "video",
-      "retrieval",
-      "embedding",
-      "multimodal"
+      "diffusion",
+      "multimodal",
+      "generation"
     ],
-    "summaryKo": "이 논문은 텍스트·이미지·문서·비디오·오디오를 아우르는 omni-modal 임베딩 모델 jina-embeddings-v5.1-omni-nano(0.95B)와 jina-embeddings-v5.1-omni-small(1.56B)을 제안하고, 5개 벤치마크에서 v5-omni 대비 평균 성능을 각각 5.3점, 3.3점 향상시키면서 다국어 텍스트 및 시각 문서 검색 성능을 유지한다고 보고한다.",
+    "summaryKo": "이 논문은 MM-DiT에서 안전성 관련 생성이 joint attention의 국소적 구성요소, 특히 key-value 투영에 집중된다는 점을 activation patching으로 분석하고, 이를 바탕으로 text-side key-value 투영의 일부 블록만 안전 파인튜닝하는 방법을 제안한다.",
     "detail": {
-      "problem": "텍스트·이미지·문서·비디오·오디오 등 여러 모달리티와 과제를 함께 다루는 omni-modal 임베딩 모델에서 기존 능력의 망각을 줄이면서 성능을 개선하는 문제를 다룬다.",
-      "method": "v5-omni를 단계적 지속 학습으로 확장해 모달리티 프로젝터를 추가 학습하고, 비전·오디오 인코더에 LoRA 어댑터를 도입하며 텍스트 과제 LoRA를 적응시킨다. 또한 문서 선택적 자기증류와 감독·레이블 앵커드 대조 손실을 사용하고 멀티모달 학습 데이터의 규모와 다양성을 확장한다.",
-      "takeaway": "5개 벤치마크 평균이 v5-omni 대비 nano에서 5.3점, small에서 3.3점 향상되고 비디오가 각각 12.0점, 8.4점 상승했으며, 다국어 텍스트 및 시각 문서 검색 성능은 유지되었다. 과제 어댑터 병합으로 v5-omni의 정확한 아키텍처를 유지하고 임베딩은 Matryoshka 절단과 저비트 양자화를 지원하지만, 초록에는 별도 한계가 명시되지 않았다."
+      "problem": "기존 안전 방법은 U-Net 확산 모델의 cross-attention을 전제로 하여, text와 image token을 joint attention으로 섞는 MM-DiT에서 unsafe semantics가 어디에 표현되고 어떤 구성요소를 편집해야 하는지 불명확하다.",
+      "method": "activation patching으로 unsafe generation을 제어하는 joint-attention 구성요소를 찾고, key-value(content-transport) 투영이 가장 효과적임을 확인한 뒤, 여러 MM-DiT backbone과 harm category에서 신뢰할 수 있는 text-side key-value 투영 및 critical blocks로 안전 파인튜닝을 제한한다.",
+      "takeaway": "SD3-M에서 이 국소화 정렬은 5개 안전 벤치마크 중 3개에서 global fine-tuning과 동등하거나 능가하면서 적은 trainable parameters로 benign quality를 더 잘 보존했고 기존 안전 방법과도 경쟁적이다. 초록에는 별도의 한계가 명시되지 않았다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.31221v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31221v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34704v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34704v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -334,27 +338,27 @@ window.PAPERS = [
     }
   },
   {
-    "id": "2612.30604",
-    "title": "Normative Reasoning from Humans to Vision-Language Models",
-    "authors": "Sichao Li et al.",
-    "published": "2026-12-18",
-    "category": "multimodal",
+    "id": "2612.34741",
+    "title": "Beyond Source Agreement: Tracing Facts in Multimodal Telephone Games",
+    "authors": "Mengni Zhou et al.",
+    "published": "2026-12-21",
+    "category": "cv",
     "categories": [
-      "cs.CV",
-      "cs.CL"
+      "cs.CV"
     ],
     "tags": [
-      "benchmark",
-      "video"
+      "embedding",
+      "multimodal",
+      "generation"
     ],
-    "summaryKo": "이 논문은 일상 상황에서 합리적 행동을 식별하고 정당화하는 VLM의 능력을 평가하기 위해 NoRA 벤치마크를 제시하고, 모델 생성 주석으로 Qwen3.5를 미세조정했을 때 행동 정렬·사실 근거·지원 연결이 개선되지만 안전 판별의 일관된 개선은 나타나지 않음을 보인다.",
+    "summaryKo": "이 논문은 다중모달 전화 게임에서 사실이 어떻게 명시적으로 유지되거나 증거 공백 후 재구성되거나 충돌 입력값을 대체하는지 추적하는 사실 수준 프로토콜을 제안하고, 출처 일치만으로는 증거 연속성과 재구성을 구분하기 어렵다고 보여준다.",
     "detail": {
-      "problem": "VLM은 장면에서 무슨 일이 일어나는지는 인식하지만 사람이 다음에 무엇을 할 합당한 이유가 있는지는 놓칠 수 있다. 저자들은 실천적 추론, 도덕 이론, 합리적 사람 기준에 기대어 VLM이 일상 상황의 합리적 행동을 식별하고 정당화하는 정도를 묻는다.",
-      "method": "1,420개 1인칭 비디오 클립으로 구성된 NoRA를 제시하며, 모델은 다음 행동 후보를 제안하고 가시적 사실·이유·행동을 잇는 그래프로 각각을 정당화한다. 이어 모델 생성 NoRA 주석으로 2B, 4B, 9B, 27B Qwen3.5 모델을 미세조정했다.",
-      "takeaway": "12개 VLM은 관련 사실 인식과 그럴듯한 행동 제안은 자주 했지만 합리적 대안을 놓치거나 행동을 뒷받침 사실에 연결하지 못했으며, 모든 8개 체크포인트가 유효 그래프를 만든 인간 주석 테스트 클립 190개 중 67개에서 미세조정은 모든 모델 크기에서 행동 정렬·사실 근거·지원 연결을 개선했고 지원 연결 개선이 가장 컸다. 전이는 과제와 프롬프트에 따라 달랐고, HarmBench의 유해 준수 감소와 XSTest의 무해 요청 거절 증가 등 안전·위험 구분의 일관된 개선은 없었다."
+      "problem": "반복적 이미지 캡션 생성과 텍스트-이미지 생성에서 출처 참조 점수는 발산을 측정하지만, 현재 지지되는 사실이 명시적으로 유지되었는지, 캡션 증거 공백 후 재구성되었는지, 또는 충돌하는 입력값을 대체했는지 식별하지 못한다.",
+      "method": "고정된 의미 표적을 긴 체인 전체에서 따라가며 각 출력을 원본 소스 및 직전 입력에서 판독 가능한 증거와 각각 비교하는 사실 수준 프로토콜을 도입한다. 문맥 조건부 디테일 분석과 매칭 임베딩 분석으로 증거 공백 및 명시적 모순 이후의 경로를 보완적으로 조사한다.",
+      "takeaway": "3개 장면 코호트, 479개 궤적, 20회 왕복에서 프로토콜은 증거 공백과 명시적 모순 뒤에도 원본 정렬 출력을 식별했고, TIFA식 엔드포인트 QA는 라운드 1에서 20 사이 Z-Image 0.948→0.823, Qwen-Image 0.938→0.802로 감소했지만 연속적 지지와 후속 재구성을 구분하지 못했다. 따라서 보존 및 복구 평가에서는 출처 일치, 즉시 입력 추종, 실제 표적 사실 변화를 함께 보고해야 한다."
     },
-    "sourceUrl": "https://arxiv.org/abs/2612.30604v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30604v1.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.34741v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34741v1.pdf",
     "recommendationModes": [
       "latest"
     ],
@@ -390,8 +394,43 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 74,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7241973465"
+    }
+  },
+  {
+    "id": "2612.04044",
+    "title": "Gaia Data Release 4. Microlensing events from all over the sky with photometry, astrometry, and lens masses",
+    "authors": "Ł. Wyrzykowski et al.",
+    "published": "2026-12-02",
+    "category": "llm",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.IM",
+      "astro-ph.SR"
+    ],
+    "tags": [
+      "survey"
+    ],
+    "summaryKo": "Gaia DR4는 5.5년의 전천 모니터링을 바탕으로 광도측정과 천체측정 정보를 결합한 최초의 대규모 전천 미세중력렌즈 사건 표본을 제공하며, 1360개 후보와 렌즈 질량 제약을 제시한다.",
+    "detail": {
+      "problem": "Gaia DR4에서 광도측정과 천체측정 정보를 함께 포함하는 대규모 전천 미세중력렌즈 후보 표본을 구축하고, 특히 천체측정 미세중력렌즈 신호와 렌즈 질량 제약을 분석하는 것이 목표이다.",
+      "method": "입력 자료와 미세중력렌즈 모델 적합, 외부 서베이와의 검증, 견고한 렌즈 질량 측정을 위한 신뢰도 컷을 설명한다.",
+      "takeaway": "1360개 후보(482개 신규) 중 336개는 신뢰할 만한 각도 아인슈타인 반지름 측정을, 192개는 렌즈 질량 사후 추정치를 포함하며 갈색왜성 8개, 중성자별 17개, 블랙홀 11개 후보가 있다. 최적 블랙홀 후보 GaiaDR4-ULENS-0826의 추론 질량은 $M_L=5.81^{+11.18}_{-2.71} M_\\odot$, 거리는 $D_L=1.33^{+0.93}_{-0.47} \\mathrm{kpc}$이고, 렌즈 분포는 은하 팽대부 방향뿐 아니라 가까운 Carina-Sagittarius Arm과 은하 반중심 방향의 Local Orion Arm을 추적한다."
+    },
+    "sourceUrl": "https://arxiv.org/abs/2612.04044v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.04044v1.pdf",
+    "recommendationModes": [
+      "week"
+    ],
+    "recommendationRanks": {
+      "week": 6
+    },
+    "metrics": {
+      "citationCount": 12,
+      "citationSource": "openalex",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
+      "openAlexId": "W7242513398"
     }
   },
   {
@@ -424,9 +463,9 @@ window.PAPERS = [
       "sixMonths": 1
     },
     "metrics": {
-      "citationCount": 1545,
+      "citationCount": 1553,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7167604932"
     }
   },
@@ -461,7 +500,7 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 33,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7154122185"
     }
   },
@@ -494,7 +533,7 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 289,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7120177137"
     }
   },
@@ -527,9 +566,9 @@ window.PAPERS = [
       "year": 2
     },
     "metrics": {
-      "citationCount": 3270,
+      "citationCount": 3297,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7119523234"
     }
   },
@@ -563,9 +602,9 @@ window.PAPERS = [
       "year": 3
     },
     "metrics": {
-      "citationCount": 2658,
+      "citationCount": 2672,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4417095222"
     }
   },
@@ -601,9 +640,9 @@ window.PAPERS = [
       "sixMonths": 2
     },
     "metrics": {
-      "citationCount": 1266,
+      "citationCount": 1269,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4414687708"
     }
   },
@@ -636,7 +675,7 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 83,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4415343831"
     }
   },
@@ -669,9 +708,9 @@ window.PAPERS = [
       "sixMonths": 4
     },
     "metrics": {
-      "citationCount": 1100,
+      "citationCount": 1106,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4417136556"
     }
   },
@@ -705,9 +744,9 @@ window.PAPERS = [
       "month": 3
     },
     "metrics": {
-      "citationCount": 350,
+      "citationCount": 356,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4416184586"
     }
   },
@@ -741,42 +780,8 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 1215,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7129030749"
-    }
-  },
-  {
-    "id": "2412.13801",
-    "title": "A Comprehensive Evaluation of Parameter-Efficient Fine-Tuning on Code Smell Detection",
-    "authors": "Beiqi Zhang et al.",
-    "published": "2024-12-18",
-    "category": "cv",
-    "categories": [
-      "cs.SE"
-    ],
-    "tags": [
-      "benchmark",
-      "detection"
-    ],
-    "summaryKo": "이 논문은 코드 스멜 탐지를 위해 4개 스멜 범주의 고품질 벤치마크를 구축하고, 9개 언어모델에 대한 4가지 PEFT 방법을 체계적으로 평가하여 PEFT가 전체 미세조정에 준하거나 능가하는 성능과 GPU 메모리 절감을 보이며 기존 베이스라인보다 우수함을 제시한다.",
-    "detail": {
-      "problem": "자동 코드 스멜 탐지는 휴리스틱 규칙의 주관성과 전통적 ML/DL 모델의 제한된 성능으로 인해 지속적인 어려움을 겪는다. LLM은 유망한 대안이지만 높은 미세조정 비용과 'LM-ready' 벤치마크의 부족이 도입을 저해한다.",
-      "method": "Complex Conditional, Complex Method, Feature Envy, Data Class에 대해 엄격한 2단계 수동 검토로 검증된 고품질 벤치마크를 구축했다. 이 벤치마크를 활용해 다양한 파라미터 크기의 9개 LM에서 4가지 PEFT 방법을 체계적으로 평가하고, 휴리스틱 기반 탐지기, DL 기반 접근법, 여러 ICL 설정의 최신 범용 LLM 베이스라인과 비교했다.",
-      "takeaway": "PEFT 방법은 코드 스멜 탐지에서 전체 미세조정에 준하거나 능가하는 효과를 달성하면서 최대 GPU 메모리 사용량을 크게 줄였다. PEFT로 튜닝된 LM은 모든 베이스라인을 지속적으로 능가했고 MCC가 0.33%에서 13.69%까지 개선되었으며 특정 스멜 범주에서 특히 두드러진 향상을 보였다. 초록에는 별도의 한계가 명시되지 않았다."
-    },
-    "sourceUrl": "https://arxiv.org/abs/2412.13801v1",
-    "pdfUrl": "https://arxiv.org/pdf/2412.13801v1.pdf",
-    "recommendationModes": [
-      "week"
-    ],
-    "recommendationRanks": {
-      "week": 6
-    },
-    "metrics": {
-      "citationCount": 14,
-      "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
-      "openAlexId": "W7148701369"
     }
   },
   {
@@ -812,7 +817,7 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 381,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7133976416"
     }
   },
@@ -843,9 +848,9 @@ window.PAPERS = [
       "month": 6
     },
     "metrics": {
-      "citationCount": 53,
+      "citationCount": 54,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4400377925"
     }
   },
@@ -881,9 +886,9 @@ window.PAPERS = [
       "year": 4
     },
     "metrics": {
-      "citationCount": 1701,
+      "citationCount": 1703,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7125135101"
     }
   },
@@ -912,9 +917,9 @@ window.PAPERS = [
       "week": 3
     },
     "metrics": {
-      "citationCount": 212,
+      "citationCount": 213,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7133184417"
     }
   },
@@ -951,7 +956,7 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 194,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4377009982"
     }
   },
@@ -981,9 +986,9 @@ window.PAPERS = [
       "year": 5
     },
     "metrics": {
-      "citationCount": 803,
+      "citationCount": 805,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4364320763"
     }
   },
@@ -1016,9 +1021,9 @@ window.PAPERS = [
       "year": 1
     },
     "metrics": {
-      "citationCount": 9621,
+      "citationCount": 9637,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4362515116"
     }
   },
@@ -1051,13 +1056,13 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 793,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W7161779024"
     }
   },
   {
     "id": "1810.13306",
-    "title": "Automated Machine Learning: From Principles to Practices",
+    "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
     "authors": "Zhenqian Shen et al.",
     "published": "2018-10-31",
     "category": "llm",
@@ -1067,6 +1072,8 @@ window.PAPERS = [
       "stat.ML"
     ],
     "tags": [
+      "benchmark",
+      "agents",
       "survey"
     ],
     "summaryKo": "이 논문은 AutoML의 형식적 정의와 원리, 검색 공간·검색 알고리즘·평가 전략에 따른 기존 연구 분류, 그리고 ML 파이프라인 구성·원샷 신경구조 탐색·파운데이션 모델 통합 등의 적용 사례를 정리한 종합 서베이이다.",
@@ -1088,14 +1095,14 @@ window.PAPERS = [
     "metrics": {
       "citationCount": 638,
       "citationSource": "openalex",
-      "citationUpdatedAt": "2026-12-21T08:31:21.303Z",
+      "citationUpdatedAt": "2026-12-22T08:31:26.570Z",
       "openAlexId": "W4392271976"
     }
   }
 ];
 
 window.PAPER_METADATA = {
-  "collectedAt": "2026-12-21T08:33:22.820Z",
+  "collectedAt": "2026-12-22T08:33:07.073Z",
   "source": "arXiv",
   "note": "Auto-collected by scripts/collect-papers.mjs. See docs/summary-guidelines.md.",
   "summarizer": "llm",
@@ -1111,20 +1118,20 @@ window.PAPER_METADATA = {
     "queryCount": 12,
     "windows": {
       "week": {
-        "from": "2026-12-15",
-        "to": "2026-12-21"
+        "from": "2026-12-16",
+        "to": "2026-12-22"
       },
       "month": {
-        "from": "2026-11-22",
-        "to": "2026-12-21"
+        "from": "2026-11-23",
+        "to": "2026-12-22"
       },
       "sixMonths": {
-        "from": "2026-06-25",
-        "to": "2026-12-21"
+        "from": "2026-06-26",
+        "to": "2026-12-22"
       },
       "year": {
-        "from": "2025-12-22",
-        "to": "2026-12-21"
+        "from": "2025-12-23",
+        "to": "2026-12-22"
       }
     },
     "fallbackModes": []
