@@ -100,7 +100,8 @@ export async function collectCitationRecommendations(apiKey, options = {}) {
       const url = buildOpenAlexUrl({ apiKey, category, ...window });
       const data = await fetcher(url);
       queryCount += 1;
-      for (const work of data.results || []) {
+      if (!Array.isArray(data?.results)) throw new Error('Invalid OpenAlex results');
+      for (const work of data.results) {
         const normalized = normalizeWork(work, category);
         if (normalized) candidates.push(normalized);
       }

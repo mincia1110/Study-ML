@@ -186,7 +186,7 @@
 
     function persist(nextItems, snapshotOnly) {
       var legacy = readLegacyIds();
-      if (legacy.code === 'limit') blockWrites(legacy.code, legacy.message);
+      if (legacy.state === 'invalid') blockWrites(legacy.code, legacy.message);
       if (writeBlocked) {
         throw libraryError(blockedCode || 'corrupt', blockedMessage || '손상된 즐겨찾기 데이터가 있어 변경하지 않았습니다. 브라우저 데이터를 복구하거나 초기화하기 전에 원본을 백업해 주세요.');
       }
@@ -380,7 +380,9 @@
           var current = currentPapers.get(imported.id);
           var chosen;
           if (current) {
-            chosen = { id: imported.id, savedAt: savedAt, updatedAt: nowIso(), paper: snapshotPaper(current, imported.id) };
+            var snapshot = snapshotPaper(current, imported.id);
+            var unchanged = existing && JSON.stringify(existing.paper) === JSON.stringify(snapshot);
+            chosen = { id: imported.id, savedAt: savedAt, updatedAt: unchanged ? existing.updatedAt : nowIso(), paper: snapshot };
           } else if (!existing || imported.updatedAt > existing.updatedAt) {
             chosen = { id: imported.id, savedAt: savedAt, updatedAt: imported.updatedAt, paper: imported.paper };
           } else {
@@ -392,20 +394,22 @@
         });
         if (nextById.size > MAX_ITEMS) throw libraryError('limit', '병합 결과가 즐겨찾기 1,000편을 초과합니다.');
         var nextItems = Array.from(nextById.values());
-        replace(nextItems);
+        if (added || updated) replace(nextItems);
         return { added: added, updated: updated, total: nextItems.length };
       },
       reload: function(papers) {
         if (papers) currentPapers = paperMap(papers);
         warning = '';
-        items = refreshSnapshots(load());
+        // Only refresh snapshots on startup. Tabs with different feeds would
+        // otherwise rewrite each other's snapshots on every storage event.
+        items = load();
         return this.list();
       },
       syncLegacy: function(papers) {
         if (papers) currentPapers = paperMap(papers);
         warning = '';
         items = load();
-        items = refreshSnapshots(syncFromLegacy());
+        items = syncFromLegacy();
         return this.list();
       },
     };

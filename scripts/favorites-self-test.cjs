@@ -75,7 +75,8 @@ assert.equal(failureBase.dump(STORAGE_KEY), beforeFailure);
 
 // Import merges by ID, keeps the oldest savedAt, and prefers the current feed snapshot.
 const importStorage = memoryStorage();
-const importStore = createStore({ storage: importStorage, papers: [paper('2608.00003', 'Current title')], now });
+let importTime = Date.parse('2026-08-12T00:00:00Z');
+const importStore = createStore({ storage: importStorage, papers: [paper('2608.00003', 'Current title')], now: () => new Date(importTime++) });
 importStore.add(paper('2608.00003', 'Initial title'));
 const exported = importStore.exportData();
 exported.items[0].paper.title = 'Imported stale title';
@@ -90,6 +91,11 @@ const result = importStore.importData(exported);
 assert.deepEqual(result, { added: 1, updated: 1, total: 2 });
 assert.equal(importStore.get('2608.00003').paper.title, 'Current title');
 assert.equal(importStore.get('2608.00003').savedAt, '2026-01-01T00:00:00.000Z');
+
+// A second import of the same backup must not change timestamps or update counts.
+const beforeRepeat = importStore.exportData().items;
+assert.deepEqual(importStore.importData(exported), { added: 0, updated: 0, total: 2 });
+assert.deepEqual(importStore.exportData().items, beforeRepeat);
 
 // Invalid imports are atomic.
 const beforeInvalid = JSON.stringify(importStore.list());
@@ -148,6 +154,9 @@ for (const raw of ['{bad', 'null', '{}', '[false]', '']) {
   storage.setItem(LEGACY_KEY, raw);
   assert.throws(() => store.syncLegacy(), { code: 'corrupt' });
   assert.equal(store.size(), 1);
+  assert.equal(storage.dump(STORAGE_KEY), before);
+  store.reload();
+  assert.throws(() => store.add(paper('2608.00006')), { code: 'corrupt' });
   assert.equal(storage.dump(STORAGE_KEY), before);
   assert.equal(storage.dump(LEGACY_KEY), raw);
 }

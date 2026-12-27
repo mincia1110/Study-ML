@@ -637,6 +637,11 @@ async function main() {
         return { results: fixture[category] };
       },
     });
+    for (const payload of [{ error: 'unavailable' }, { results: 'invalid' }, null]) {
+      await assert.rejects(collectCitationRecommendations('test', {
+        fetcher: async () => payload,
+      }), /Invalid OpenAlex/);
+    }
     assert.equal(fixtureResult.queryCount, 12);
     assert.deepEqual(Object.keys(fixtureResult.byMode), Object.keys(CITATION_MODES));
     assert.equal(fixtureResult.byMode.week.length, 6);

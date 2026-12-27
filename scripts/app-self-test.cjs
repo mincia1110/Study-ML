@@ -97,6 +97,18 @@ assert.equal(normal.values.size, 0);
 normal.toggle();
 assert.equal(normal.get('#favorite-count').textContent, '1');
 
+// A tab with older paper data must not write its snapshot back on storage events.
+const stale = start();
+stale.toggle();
+const newer = JSON.parse(stale.values.get(library.STORAGE_KEY));
+newer.items[0].paper.title = 'Updated by another tab';
+const newerRaw = JSON.stringify(newer);
+stale.values.set(library.STORAGE_KEY, newerRaw);
+for (const key of [library.STORAGE_KEY, library.LEGACY_KEY]) {
+  stale.storageEvent({ key });
+  assert.equal(stale.values.get(library.STORAGE_KEY), newerRaw);
+}
+
 async function testConcurrentTabs() {
   const values = new Map();
   let queue = Promise.resolve();
